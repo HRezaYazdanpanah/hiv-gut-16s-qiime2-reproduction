@@ -1,0 +1,7 @@
+stage	read_pairs_118_stool	pct_of_dada2_input
+raw	10975219	106.9
+input	10267486	100.0
+filtered	7085697	69.0
+denoised	6883467	67.0
+merged	6619575	64.5
+non-chimeric	6085979	59.3

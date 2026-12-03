@@ -1,0 +1,9 @@
+metric	value
+eligible genera	224
+ANCOM-BC2 q<0.05	93
+ANCOM-BC2 q<0.05 and passed_ss	29
+DESeq2 q<0.05	31
+both q<0.05	24
+both q<0.05, same direction	20
+ANCOM-BC2 q<0.25	150
+DESeq2 q<0.25	78
